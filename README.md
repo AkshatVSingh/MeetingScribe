@@ -295,14 +295,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **React** for the component framework
 - The open-source community for inspiration
 
----
 
-## 📬 Contact & Support
-
-**Author:** Your Name  
-**Email:** your.email@example.com  
-**GitHub:** [@yourusername](https://github.com/yourusername)  
-**Issues:** [GitHub Issues](https://github.com/yourusername/meetingscribe/issues)
 
 ---
 
