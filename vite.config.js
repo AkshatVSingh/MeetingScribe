@@ -8,10 +8,10 @@ export default defineConfig({
     chunkSizeWarningLimit: 700,
     rollupOptions: {
       output: {
-        manualChunks: {
-          react:    ['react', 'react-dom'],
-          charts:   ['recharts'],
-          i18n:     ['./src/i18n/translations.js'],
+        manualChunks: (id) => {
+          if (id.includes('node_modules/react') || id.includes('node_modules/react-dom')) return 'react';
+          if (id.includes('node_modules/recharts') || id.includes('node_modules/d3')) return 'charts';
+          if (id.includes('i18n/translations')) return 'i18n';
         },
       },
     },
