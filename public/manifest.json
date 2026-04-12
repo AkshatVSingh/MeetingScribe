@@ -1,0 +1,12 @@
+{
+  "name": "MeetingScribe",
+  "short_name": "MeetingScribe",
+  "description": "AI-powered meeting intelligence",
+  "start_url": "/MeetingScribe/",
+  "display": "standalone",
+  "background_color": "#0c0c0f",
+  "theme_color": "#6c63ff",
+  "icons": [
+    { "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236c63ff'/><circle cx='50' cy='42' r='12' fill='white'/><path d='M30 72 Q50 58 70 72' stroke='white' stroke-width='6' fill='none' stroke-linecap='round'/></svg>", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
